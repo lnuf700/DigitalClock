@@ -1,0 +1,9 @@
+{
+  "name": "faisal-clock",
+  "version": "1.0.0",
+  "description": "Web clock named FAISAL",
+  "main": "clock.js",
+  "scripts": {
+    "start": "node clock.js"
+  }
+}
